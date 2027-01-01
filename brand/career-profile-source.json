@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-27",
+  "updated": "2027-01-01",
   "identity": {
     "name": "Muhammad Aftab Shaukat",
     "shortName": "Aftab Shaukat",
@@ -8,12 +8,13 @@
     "portfolio": "https://aftabshaukat.me/",
     "linkedin": "https://www.linkedin.com/in/healthcare-rcm-leader/",
     "github": "https://github.com/aashaukatc",
-    "orcid": "https://orcid.org/0009-0009-0342-9877"
+    "orcid": "https://orcid.org/0009-0009-0342-9877",
+    "company": "https://rootrcm.com/"
   },
   "positioning": {
-    "headline": "Healthcare RCM & Operations Leader | Solutions Architecture | Business Analysis | Revenue Intelligence | Data & AI Systems",
+    "headline": "Founder of ROOT | Healthcare RCM & Operations Leader | Solutions Architecture | Revenue Intelligence | Data & AI Systems",
     "tagline": "Healthcare operations, data, and systems—made executable.",
-    "summary": "Senior healthcare revenue-cycle and operations leader with 12+ years supporting U.S. healthcare across billing, A/R, denials, payer operations, business analysis, client implementation, analytics, automation, and systems optimization. Translates operational complexity into measurable workflows, governed data, decision-support systems, and implementation-ready execution.",
+    "summary": "Founder of ROOT (Revenue Operations & Outcomes Technology Incorporated). Senior healthcare revenue-cycle and operations leader with 12+ years supporting U.S. healthcare across billing, A/R, denials, payer operations, business analysis, client implementation, analytics, automation, and systems optimization. Translates operational complexity into measurable workflows, governed data, decision-support systems, and implementation-ready execution.",
     "websiteHero": "Healthcare operations. Engineered for impact."
   },
   "verifiedScale": [
@@ -25,8 +26,9 @@
     "5+ cumulative years of Epic RCM experience"
   ],
   "linkedin": {
-    "headline": "Healthcare RCM & Operations Leader | Solutions Architecture | Business Analysis | Revenue Intelligence | Data & AI Systems",
+    "headline": "Founder of ROOT | Healthcare RCM & Operations Leader | Solutions Architecture | Revenue Intelligence | Data & AI Systems",
     "about": [
+      "I founded ROOT to connect accountable U.S. healthcare revenue-cycle operations with governed data intelligence. I lead client solutions and service delivery.",
       "I turn complex healthcare revenue operations into systems that teams can measure, govern, and improve.",
       "Across 12+ years supporting U.S. healthcare, my work has covered billing, A/R, denials, eligibility, authorization, payer operations, credentialing, client implementation, analytics, automation, and workflow optimization. That frontline depth now informs my work in solutions architecture, business analysis, product-oriented delivery, and revenue intelligence.",
       "My strongest contribution is connecting operations, data, and execution: diagnosing where work or revenue is getting stuck; translating the problem into requirements and controls; building decision-ready reporting; and supporting implementation through UAT, adoption, escalation, and measurable follow-through.",
@@ -34,11 +36,11 @@
     ]
   },
   "github": {
-    "bio": "Healthcare RCM and operations leader building revenue intelligence, workflow systems, data products, and implementation-ready solutions.",
-    "profileLead": "I turn complex healthcare operations into measurable workflows, governed data, and systems teams can execute."
+    "bio": "Founder of ROOT | Healthcare RCM, revenue intelligence, process architecture and applied data systems.",
+    "profileLead": "Founder of ROOT. I turn complex healthcare operations into measurable workflows, governed data, and systems teams can execute."
   },
   "orcid": {
-    "biography": "Healthcare revenue-cycle and operations practitioner focused on RCM systems, operational analytics, implementation workflows, remote-monitoring revenue architecture, and applied digital-health research."
+    "biography": "Founder of ROOT and healthcare revenue-cycle and operations practitioner focused on RCM systems, operational analytics, implementation workflows, remote-monitoring revenue architecture, and applied digital-health research."
   },
   "website": {
     "home": "https://aftabshaukat.me/",
