@@ -10,7 +10,7 @@ Healthcare RCM | Solutions Architecture | Governed Data | AI-Assisted Operations
 
 </div>
 
-I am the Founder of [ROOT (Revenue Operations & Outcomes Technology)](https://rootrcm.com/en), a U.S. healthcare revenue cycle company. I lead client solutions, operational architecture and service delivery from Rawalpindi, Pakistan.
+I am the Founder of [ROOT (Revenue Operations & Outcomes Technology)](https://rootrcm.com/en), a U.S. healthcare revenue cycle company that launched in September 2026. I lead client solutions, operational architecture and service delivery from Rawalpindi, Pakistan.
 
 I have **8+ years in U.S. healthcare RCM and billing systems (since 2018)** and **12+ years across economic analysis, enterprise operations and systems**. I have worked in billing, accounts receivable, credentialing, business analysis and solution design.
 
@@ -46,8 +46,8 @@ This describes hands-on experience and not vendor certification.
 
 | Period | Organization | Role |
 |---|---|---|
-| Current | ROOT | Founder |
-| 2023 – 2026 | Medlink Communications | Lead RCM Specialist, then RCM Solutions Architect and Process Optimization Manager |
+| Sep 2026 – Present | ROOT | Founder |
+| 2023 – Sep 2026 | Medlink Communications | Lead RCM Specialist, then RCM Solutions Architect and Process Optimization Manager |
 | 2020 – 2023 | Medco Dynamics | Senior Business Analyst |
 | 2021 – 2023 | Physician's Choice, Inc. | Revenue Cycle and Credentialing Specialist |
 | 2019 – 2023 | Quantum Medical Billing & IT Technologies | Founder and Director, Strategic Operations |

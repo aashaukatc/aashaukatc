@@ -1,7 +1,2 @@
-node_modules/
-.cache/
-.npm/
 .env
 .DS_Store
-output/**
-!output/.gitkeep
