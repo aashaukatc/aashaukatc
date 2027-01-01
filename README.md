@@ -39,7 +39,7 @@ This describes hands-on experience and not vendor certification.
 | Stage | Venture |
 |---|---|
 | Live | [ROOT](https://rootrcm.com/en), including its embedded [DIRT intelligence layer](https://rootrcm.com/en/technology) |
-| In build | [Masla Yeh Hai](https://maslayehhai.com/), [AynaMate](https://aynamate.life/) and [Sehatyaab](https://github.com/aashaukatc/Sehatyab) |
+| In build | [Masla Yeh Hai](https://maslayehhai.com/), AynaMate and [Sehatyaab](https://github.com/aashaukatc/Sehatyab) |
 | Research | [Ananas](https://github.com/aashaukatc/-Ananas) |
 
 ## Career
