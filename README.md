@@ -1,61 +1,42 @@
-<div align="center">
+<a href="https://aftabshaukat.me/"><img src="banner.svg" alt="Muhammad Aftab Shaukat, Founder of ROOT. Healthcare RCM systems, data intelligence and venture builder" width="100%"></a>
 
-# Muhammad Aftab Shaukat
+I provide healthcare data intelligence as a service, directly and through [ROOT](https://rootrcm.com/en).<br>
+I turn fragmented billing, payer and operations data into numbers a team can trace and problems someone owns.<br>
+8+ years in U.S. healthcare revenue cycle, and 12+ years across economic analysis, operations and systems.
 
-### Founder of ROOT
+[![Website](https://img.shields.io/badge/Website-aftabshaukat.me-10B981?style=flat-square&labelColor=09090B)](https://aftabshaukat.me/)
+[![ROOT](https://img.shields.io/badge/ROOT-rootrcm.com-10B981?style=flat-square&labelColor=09090B)](https://rootrcm.com/en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-3B82F6?style=flat-square&labelColor=09090B)](https://www.linkedin.com/in/healthcare-rcm-leader/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--0342--9877-3B82F6?style=flat-square&labelColor=09090B&logo=orcid)](https://orcid.org/0009-0009-0342-9877)
+[![Book a Briefing](https://img.shields.io/badge/Book_a_Briefing-Start_here-F4F4F5?style=flat-square&labelColor=09090B)](https://aftabshaukat.me/contact.html)
 
-Healthcare RCM | Solutions Architecture | Governed Data | AI-Assisted Operations
+## Venture and systems matrix
 
-[**Website**](https://aftabshaukat.me/) · [**Ventures**](https://aftabshaukat.me/work.html) · [**Services**](https://aftabshaukat.me/services.html) · [**Resume**](https://aftabshaukat.me/resume.html) · [**Contact**](https://aftabshaukat.me/contact.html)
+| Venture | What it does | Stage | Open |
+|---|---|---|---|
+| **ROOT** (Revenue Operations & Outcomes Technology) | U.S. healthcare revenue cycle work with a named owner for every claim, and the DIRT intelligence layer built in | 🟢 Live | [Site](https://rootrcm.com/en) · [Technology](https://rootrcm.com/en/technology) |
+| **Governance-First Clean-Room RCM Reference** | Synthetic reference that catches duplicates, drift and unmapped payers before a report is published | 🟢 Live | [Code](https://github.com/aashaukatc/governance-first-cleanroom-rcm) · [Demonstration](https://aftabshaukat.me/cleanroom-rcm-proof.html) |
+| **Artivonix** | Affiliated venture, separate from ROOT | 🟢 Live | [Details](https://aftabshaukat.me/work.html#artivonix) |
+| **AynaMate** | Digital marketplace for beauty services, with structured listings and booking | 🟠 Active build | [aynamate.life](https://aynamate.life/) · [Details](https://aftabshaukat.me/work.html#aynamate) |
+| **Masla Yeh Hai** | Civic media and education that explains one problem at a time | 🟠 Active build | [Site](https://maslayehhai.com/) · [Code](https://github.com/aashaukatc/maslayehhai) |
+| **Sehatyaab Fresh Batch** | Small-batch functional nutrition with visible ingredients and dates | 🟠 Active build | [Product](https://aftabshaukat.me/sehatyaab-protein-bites.html) · [Code](https://github.com/aashaukatc/Sehatyab) |
+| **Ananas** | Cloud engineering workspace concept with human approval | 🟠 Active build | [Code](https://github.com/aashaukatc/-Ananas) |
+| **Post-Acute, Hospice and SNF Billing** | Who to bill, which denials to expect and who acts first | 🔵 R&D | [Brief](https://aftabshaukat.me/hospice-nursing-home-billing-rcm.html) |
+| **Remote Patient Monitoring Blueprint** | Billing triggers and evidence by code family, with 2027 rules | 🔵 R&D | [Blueprint](https://aftabshaukat.me/remote-monitoring-rcm-architecture.html) |
+| **Enterprise RCM Systems** | One governed view across several billing platforms, with owned exceptions | 🔵 R&D | [Capabilities](https://aftabshaukat.me/services.html#platforms) |
 
-</div>
+## Systems and technical snapshot
 
-I am the Founder of [ROOT (Revenue Operations & Outcomes Technology)](https://rootrcm.com/en), a U.S. healthcare revenue cycle company that launched in September 2026. I lead client solutions, operational architecture and service delivery from Rawalpindi, Pakistan.
-
-I have **8+ years in U.S. healthcare RCM and billing systems (since 2018)** and **12+ years across economic analysis, enterprise operations and systems**. I have worked in billing, accounts receivable, credentialing, business analysis and solution design.
-
-## Start here
-
-| Project | What you can check |
+| Area | Hands-on experience |
 |---|---|
-| [Governance-First Clean-Room RCM Reference](https://github.com/aashaukatc/governance-first-cleanroom-rcm) | Code, SQL, tests and a working paper. It is a **synthetic, clean-room public research companion** and not a production client platform. |
-| [Clean-room demonstration](https://aftabshaukat.me/cleanroom-rcm-proof.html) | Six messy synthetic files, seven controls, and why the result says "do not publish yet". |
-| [Healthcare RCM transformation guide](https://aftabshaukat.me/healthcare-rcm-transformation.html) | Where revenue work breaks, the 2027 prior authorization rules, and when automation is worth it. |
-| [Hospice and nursing home billing](https://aftabshaukat.me/hospice-nursing-home-billing-rcm.html) | Who should be billed, which denials to expect and who should act first. |
-| [Remote monitoring billing](https://aftabshaukat.me/remote-monitoring-rcm-architecture.html) | RPM and RTM triggers, evidence and 2027 changes. |
+| Healthcare platforms | Epic billing workqueues, eClinicalWorks and eBO, Athenahealth, Tebra (Kareo), NextGen, Office Ally, Waystar, Availity |
+| Revenue cycle | Claims, denials and appeals, A/R, payment posting, underpayments, prior authorization, credentialing |
+| Data and reporting | Python, SQL Server, Power Query, DAX, Power BI, Excel |
+| Automation | UiPath, Power Automate and AI-assisted steps with human approval |
+| Analysis and delivery | Requirements, process maps, user stories, acceptance criteria, user testing, go-live |
 
-## What I work on
+This is working experience, not vendor certification. The clean-room reference uses synthetic data and is not a production client platform.
 
-- **Revenue cycle:** claims, denials and appeals, accounts receivable, payment posting, underpayments, prior authorization, credentialing and enrollment
-- **Process and product analysis:** requirements, process maps, user stories, acceptance criteria, user testing and go-live
-- **Data and reporting:** Python, SQL Server, Power Query, DAX, Power BI and Excel
-- **Automation:** UiPath, Power Automate and AI-assisted steps with human approval
-- **Healthcare platforms used:** Epic billing workqueues, eClinicalWorks and eBO, Athenahealth, NextGen, Tebra (Kareo), Office Ally, Waystar and Availity
+---
 
-This describes hands-on experience and not vendor certification.
-
-## Ventures by stage
-
-| Stage | Venture |
-|---|---|
-| Live | [ROOT](https://rootrcm.com/en), including its embedded [DIRT intelligence layer](https://rootrcm.com/en/technology) |
-| In build | [Masla Yeh Hai](https://maslayehhai.com/), AynaMate and [Sehatyaab](https://github.com/aashaukatc/Sehatyab) |
-| Research | [Ananas](https://github.com/aashaukatc/-Ananas) |
-
-## Career
-
-| Period | Organization | Role |
-|---|---|---|
-| Sep 2026 – Present | ROOT | Founder |
-| 2023 – Sep 2026 | Medlink Communications | Lead RCM Specialist, then RCM Solutions Architect and Process Optimization Manager |
-| 2020 – 2023 | Medco Dynamics | Senior Business Analyst |
-| 2021 – 2023 | Physician's Choice, Inc. | Revenue Cycle and Credentialing Specialist |
-| 2019 – 2023 | Quantum Medical Billing & IT Technologies | Founder and Director, Strategic Operations |
-| 2018 – 2020 | PMTAC / Physicians Revenue Group | Senior Billing Specialist, A/R |
-| 2013 – 2018 | Right Vision Media Syndicate | Junior Economist |
-
-## Connect
-
-[Contact page](https://aftabshaukat.me/contact.html) · [LinkedIn](https://www.linkedin.com/in/healthcare-rcm-leader/) · [ORCID](https://orcid.org/0009-0009-0342-9877) · [X](https://x.com/aaaftabshaukat)
-
-Please do not send patient information or credentials.
+[Ventures](https://aftabshaukat.me/work.html) · [Services](https://aftabshaukat.me/services.html) · [About](https://aftabshaukat.me/about.html) · [Resume](https://aftabshaukat.me/resume.html) · [Book a briefing](https://aftabshaukat.me/contact.html)

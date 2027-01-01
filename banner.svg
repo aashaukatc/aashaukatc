@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Muhammad Aftab Shaukat</title><desc id="d">Founder of ROOT. Healthcare RCM Systems, Data Intelligence and Venture Builder.</desc>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="1041" y1="0" x2="1130" y2="0"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs>
+<rect width="1200" height="300" rx="14" fill="#09090B"/>
+<g fill="none" stroke="#2A2F3A" stroke-width="1.5"><path d="M842 60H890C930 60 925 150 965 150M842 105H880C925 105 925 150 965 150M842 195H880C925 195 925 150 965 150M842 240H890C930 240 925 150 965 150"/></g>
+<path d="M842 150H965" fill="none" stroke="#2A2F3A" stroke-width="1.5"/>
+<g fill="#14171E" stroke="#3F4654"><rect x="798" y="48" width="44" height="24" rx="4"/><rect x="798" y="93" width="44" height="24" rx="4"/><rect x="798" y="138" width="44" height="24" rx="4"/><rect x="798" y="183" width="44" height="24" rx="4"/><rect x="798" y="228" width="44" height="24" rx="4"/></g>
+<rect x="965" y="112" width="76" height="76" rx="10" fill="#0D2A21" stroke="#10B981" stroke-width="1.5"/>
+<path d="M981 138H1025M981 150H1025M981 162H1007" stroke="#34D399" stroke-width="2"/>
+<path d="M1041 150H1130" stroke="url(#g)" stroke-width="2"/><circle cx="1142" cy="150" r="11" fill="#10203A" stroke="#60A5FA" stroke-width="1.5"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="56" y="134" font-size="50" font-weight="700" letter-spacing="-1.2" fill="#F4F4F5">Muhammad Aftab Shaukat</text>
+<text x="58" y="182" font-size="23" fill="#C4C7CE">Founder of ROOT | Healthcare RCM Systems,</text>
+<text x="58" y="214" font-size="23" fill="#C4C7CE">Data Intelligence &amp; Venture Builder</text></g>
+</svg>
