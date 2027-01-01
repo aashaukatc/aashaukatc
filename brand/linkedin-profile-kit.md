@@ -4,11 +4,11 @@ Canonical source: `brand/career-profile-source.json`
 
 ## Headline
 
-Healthcare RCM & Operations Leader | Solutions Architecture | Business Analysis | Revenue Intelligence | Data & AI Systems
+Founder of ROOT | Healthcare RCM & Operations Leader | Solutions Architecture | Revenue Intelligence | Data & AI Systems
 
 ## About
 
-I turn complex healthcare revenue operations into systems that teams can measure, govern, and improve.
+I founded ROOT to connect accountable U.S. healthcare revenue-cycle operations with governed data intelligence. I turn complex healthcare revenue operations into systems that teams can measure, govern, and improve.
 
 Across 12+ years supporting U.S. healthcare, my work has covered billing, A/R, denials, eligibility, authorization, payer operations, credentialing, client implementation, analytics, automation, and workflow optimization. That frontline depth now informs my work in solutions architecture, business analysis, product-oriented delivery, and revenue intelligence.
 

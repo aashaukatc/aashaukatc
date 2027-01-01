@@ -2,11 +2,11 @@
 
 # Muhammad Aftab Shaukat
 
-### Healthcare Operations. Engineered for Impact.
+### Founder of ROOT · Healthcare Operations, Engineered for Impact.
 
 **Healthcare RCM · Operations Strategy · Business Analysis · Data Intelligence · Solutions Architecture · AI-Assisted Systems**
 
-Healthcare operations, data, and systems—made executable.
+I founded [ROOT — Revenue Operations & Outcomes Technology](https://rootrcm.com/en/company#person-aftab) to connect accountable U.S. healthcare revenue-cycle operations with governed data intelligence.
 
 [**Portfolio**](https://aftabshaukat.me/) · [**Expertise**](https://aftabshaukat.me/services.html) · [**Selected Work**](https://aftabshaukat.me/work.html) · [**Résumé**](https://aftabshaukat.me/resume.html) · [**Contact**](https://aftabshaukat.me/contact.html)
 
@@ -18,7 +18,7 @@ Healthcare operations, data, and systems—made executable.
 
 I turn fragmented revenue-cycle workflows, operational constraints, and messy data into systems people can understand, measure, and use.
 
-My professional foundation is **12+ years supporting U.S. healthcare revenue cycle operations**. I connect that experience to business analysis, process optimization, data models, implementation, product architecture, and responsible AI-assisted workflow design.
+As Founder of ROOT, I lead client solutions and service delivery. My professional foundation is **12+ years supporting U.S. healthcare revenue cycle operations**. I connect that experience to business analysis, process optimization, data models, implementation, product architecture, and responsible AI-assisted workflow design.
 
 The focus is practical: **diagnose the constraint → design the operating model → implement controls → measure results.**
 
@@ -47,13 +47,21 @@ The focus is practical: **diagnose the constraint → design the operating model
 
 ## Featured work
 
-### [DIRT — Data Intelligence for Revenue Transformation](https://dirtrcm.com/)
+### [ROOT — Revenue Operations & Outcomes Technology](https://rootrcm.com/en)
 
-A healthcare revenue-intelligence initiative exploring governed analysis of payer behavior, denials, payment patterns, financial leakage and operational decision support.
+Founded ROOT to bring accountable revenue-cycle operations and data intelligence together for independent U.S. healthcare practices. [Meet ROOT’s leadership](https://rootrcm.com/en/company#person-aftab).
 
-### [RCM Data Platform](https://github.com/aashaukatc/rcm-data-platform)
+### [DIRT — Data Intelligence for Revenue Transformation](https://rootrcm.com/en/technology)
 
-Architecture for converting heterogeneous healthcare RCM exports into validated analytical models, workflow visibility, reconciliation controls and decision-ready reporting.
+An embedded ROOT capability focused on governed payer, denial, payment, revenue exposure and operational decision support.
+
+### [Governance-first clean-room RCM architecture](https://github.com/aashaukatc/governance-first-cleanroom-rcm)
+
+A public working paper and reproducible, synthetic-data reference implementation for report contracts, controlled ingestion, data lineage, schema drift, semantic mappings and financial reconciliation. This is research evidence, not a journal-publication or commercial-outcome claim.
+
+### RCM Data Platform
+
+Governed healthcare analytical architecture for reconciliation controls and decision-ready reporting; implementation source is private. The public clean-room reference above demonstrates related patterns using synthetic data.
 
 ### Published public guides on this portfolio
 
@@ -66,7 +74,9 @@ My systems work extends beyond healthcare into product concepts, business resear
 
 - [Masla Yeh Hai](https://maslayehhai.com/) — public education and civic-intelligence platform.
 - [Sehatyaab](https://github.com/aashaukatc/Sehatyab) — research-led nutrition commerce and product information exploration.
-- [AynaMate](https://aynamate.life/) — privacy-oriented marketplace architecture.
+- [AynaMate](https://aynamate.life/) — in-development privacy-oriented marketplace architecture.
+- [Ananas](https://github.com/aashaukatc/-Ananas) — cloud-native, compute-decoupled AI engineering reference.
+- Multi-branch operating systems — anonymized applied architecture across workshop workflows, inventory and accounting.
 
 Projects have different lifecycle stages; they are not represented as audited commercial successes.
 
@@ -74,6 +84,7 @@ Projects have different lifecycle stages; they are not represented as audited co
 
 | Period | Work | Focus |
 |---|---|---|
+| Current founder role | ROOT | Client solutions, service delivery, revenue operations architecture and DIRT intelligence |
 | 2023 onward (existing public career record) | Medlink Communications | RCM workflow architecture, operational reporting, escalations and process optimization |
 | 2020–2023 | Medco Dynamics | Business analysis, requirements, process design and implementation support |
 | 2019–2023 | Quantum Medical Billing & IT Technologies | Strategic operations, billing, credentialing, onboarding and governance |
